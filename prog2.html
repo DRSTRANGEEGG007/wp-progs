@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Math Eval</title>
+        <script>
+            function calc(){
+                let exp=document.getElementById("exp").value;
+                try{document.getElementById("res").innerText="Result"+eval(exp);}
+                catch{document.getElementById("res").innerText="Invalid";}
+            }
+            </script>
+    </head>
+    <body>
+        <label for="exp">Enter expression:</label>
+        <input id="exp"><button onclick="calc()">Evaluate</button>
+        <div id="res"></div>
+    </body>
+</html>

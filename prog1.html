@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Form Validation</title>
+        <script>
+            function validateForm(){
+                let f= document.forms["myForm"],
+                n=f["name"].value.trim(),
+                e=f["email"].value.trim(),
+                m=f["mobile"].value.trim();
+                if(!n||!e||!m){alert("All fields required");
+                    return false;
+                }
+                if(!/^[\w.-]+@[\w.-]+\.\w{2,4}$/.test(e)){
+                    alert("Invalid email"); return false;
+                }
+                if(!/^\d{10}$/.test(m)){
+                    alert("Mobile must be 10 digits"); return false;
+                }
+                return true;
+            }
+        </script>
+    </head>
+    <body>
+        <form name="myForm" onsubmit="return validateForm()">
+            Name:<input name="name"><br>Email:<input name="email"><br>
+            Mobile:<input name="mobile"><br>
+            Gender:<input type="radio" name="g">M<input type="radio" name="g">F<br>
+            <input type="submit" value="Submit">
+        </form>
+    </body>
+</html>

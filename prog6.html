@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Student</title>
+        <script>
+            function calc(){
+                let m=[...document.getElementsByClassName('m')].map(x=>+x.value||0);
+                    let t=m.reduce((a,b)=>a+b,0),a=t/m.length;
+                    let r=a>40?"Pass":"Fail",g=a>80?"A":a>=60?"B":a>=40?"C":"F";
+                    document.getElementById("out").innerHTML=`Total:${t}<br>
+                    Avg:${a.toFixed(2)}<br>Res:${r}<br>Grade:${g}`;
+            }
+        </script>
+    </head>
+    <body>
+        Marks:<input class="m"><input class="m"><input class="m">
+        <button onclick="calc()">Calculate</button><p id="out"></p>
+    </body>
+</html>

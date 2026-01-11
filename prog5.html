@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Date</title>
+    </head>
+    <body>
+        <p id="d"></p>
+        <script>
+            let dt=new Date(),
+            days=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],
+            mon=["jan","feb","mar","apr","may","jun","jul","aug","sep","oct","nov","dec"];
+            document.getElementById("d").innerText=`${days[dt.getDay()]},${mon[dt.getMonth()]},
+            ${dt.getDate()},${dt.getFullYear()}`;
+            </script>
+    </body>
+</html>

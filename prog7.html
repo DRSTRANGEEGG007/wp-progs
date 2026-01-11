@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Payroll</title>
+        <script>
+            function calc(){
+                let bp=+document.getElementById("bp").value;
+                let da=bp*0.2,hra=bp*0.15,pf=bp*0.12,
+                g=bp+da+hra,tax=g*0.1;
+                let d=pf+tax,n=g-d;
+                document.getElementById("r").innerHTML=`Basic:${bp}<br>
+                DA:${da}<br>HRA:${hra}<br>Gross:${g}<br>PF:${pf}<br>Tax:${tax}<br>
+                Deductions:${d}<br>Net:${n}`;
+            }
+            </script>
+    </head>
+    <body>
+        BP:<input id="bp"><button onclick="calc()">Calculate</button>
+        <p id="r"></p>
+    </body>
+</html>
